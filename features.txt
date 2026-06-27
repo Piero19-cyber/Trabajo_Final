@@ -1,0 +1,4 @@
+/*Características del Proyecto*/
+/*Gestión de usuarios*/
+/*Autenticación segura*/
+/*Reportes en tiempo real*/
